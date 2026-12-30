@@ -1,6 +1,6 @@
 # Paired skin RNA in psoriasis and atopic dermatitis
 
-Lesional NTRK2 was lower in psoriasis. Atopic dermatitis showed no clear increase, leaving the predicted reversal unresolved.
+The psoriasis decrease alone could explain the NTRK2 contrast between diseases. Atopic dermatitis showed no clear increase, leaving the predicted reversal unresolved.
 
 [Interactive article](https://synthoryai.github.io/paired-skin-rna/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/paired-skin-rna/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 

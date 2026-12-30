@@ -7,7 +7,7 @@
   "scope": "The original holdout is reprocessed, including eligibility, same-batch and adjusted analyses. Discovery in GSE121212 and the earlier gene screen are outside this check.",
   "next": "A new cohort with paired biopsies and cell-specific measurements could distinguish cell composition from within-cell changes.",
   "field": "Inflammatory dermatology · Paired RNA",
-  "lead": "Lesional NTRK2 was lower in psoriasis. Atopic dermatitis showed no clear increase, leaving the predicted reversal unresolved.",
+  "lead": "The psoriasis decrease alone could explain the NTRK2 contrast between diseases. Atopic dermatitis showed no clear increase, leaving the predicted reversal unresolved.",
   "question": "A disease interaction can occur without a reversal. Is lesional NTRK2 higher than paired nonlesional RNA in atopic dermatitis (AD) and lower in psoriasis?",
   "method": "After discovery in GSE121212, we tested GSE154200 using 46 adult AD and 88 adult psoriasis pairs. We subtracted the nonlesional value from the lesional value within each donor, then subtracted the psoriasis mean from the AD mean.",
   "results": "Of 88 psoriasis pairs, 80 had lower lesional NTRK2. The mean lesion difference was −0.968 log₂(CPM + 1). In 46 atopic dermatitis pairs it was +0.008 (99% CI −0.243 to +0.260). The between-disease difference was +0.976 (99% CI +0.662 to +1.290). The prediction required all three components. Both secondary interactions passed, ANKRD33B +1.829 and PGBD5 −1.883.",
