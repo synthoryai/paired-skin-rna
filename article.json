@@ -1,0 +1,100 @@
+{
+  "repo": "paired-skin-rna",
+  "title": "Paired skin RNA in psoriasis and atopic dermatitis",
+  "units": "134 donor pairs · 268 biopsies",
+  "level": "Processed-data reproduction",
+  "source": "GSE154200 counts and MINiML metadata",
+  "scope": "The original holdout is reprocessed, including eligibility, same-batch and adjusted analyses. Discovery in GSE121212 and the earlier gene screen are outside this check.",
+  "next": "A new cohort with paired biopsies and cell-specific measurements could distinguish cell composition from within-cell changes.",
+  "field": "Inflammatory dermatology · Paired RNA",
+  "lead": "Lesional NTRK2 was lower in psoriasis. Atopic dermatitis showed no clear increase, leaving the predicted reversal unresolved.",
+  "question": "A disease interaction can occur without a reversal. Is lesional NTRK2 higher than paired nonlesional RNA in atopic dermatitis (AD) and lower in psoriasis?",
+  "method": "After discovery in GSE121212, we tested GSE154200 using 46 adult AD and 88 adult psoriasis pairs. We subtracted the nonlesional value from the lesional value within each donor, then subtracted the psoriasis mean from the AD mean.",
+  "results": "Of 88 psoriasis pairs, 80 had lower lesional NTRK2. The mean lesion difference was −0.968 log₂(CPM + 1). In 46 atopic dermatitis pairs it was +0.008 (99% CI −0.243 to +0.260). The between-disease difference was +0.976 (99% CI +0.662 to +1.290). The prediction required all three components. Both secondary interactions passed, ANKRD33B +1.829 and PGBD5 −1.883.",
+  "limit": "The psoriasis decrease alone can yield this interaction. Previous work reported the psoriasis directions for the secondary genes. The five intervals at 99% protect a family at 95%. They do not establish a cellular mechanism or priority.",
+  "checks": "Excluding pairs with either library below one million counts left 38 and 74 pairs. The atopic dermatitis mean changed to −0.023 and the interaction stayed positive at +0.962. This exploratory restriction illustrates the fragility of the proposed increase.",
+  "refs": [
+    [
+      "Tsoi et al. · RNA sequencing in atopic dermatitis and psoriasis",
+      "https://pubmed.ncbi.nlm.nih.gov/30641038/"
+    ],
+    [
+      "GSE121212 · Discovery cohort · paired skin biopsies",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121212"
+    ],
+    [
+      "Böhner et al. · inflammatory skin disease cohort",
+      "https://pubmed.ncbi.nlm.nih.gov/37119871/"
+    ],
+    [
+      "Wasserer et al. · IFNG-defined subgroups in atopic dermatitis",
+      "https://pubmed.ncbi.nlm.nih.gov/38892346/"
+    ],
+    [
+      "GSE154200 · Validation series · lesional and nonlesional skin",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154200"
+    ],
+    [
+      "Ennouri et al. · PGBD5 in Table 1, p. 5 and ANKRD33B in Table 2, p. 6",
+      "https://doi.org/10.2147/PTT.S580680"
+    ]
+  ],
+  "figures": [
+    {
+      "tab": "NTRK2",
+      "title": "Paired changes by diagnosis",
+      "caption": "Lesional minus nonlesional RNA. Each interval is a 99% component of a five-test Bonferroni family.",
+      "axis": "log₂(CPM + 1)",
+      "digits": 3,
+      "rows": [
+        [
+          "Atopic dermatitis · 46",
+          "genes/NTRK2/effects/primary/AD change/estimate",
+          "genes/NTRK2/effects/primary/AD change/CI99/0",
+          "genes/NTRK2/effects/primary/AD change/CI99/1"
+        ],
+        [
+          "Psoriasis · 88",
+          "genes/NTRK2/effects/primary/PSO change/estimate",
+          "genes/NTRK2/effects/primary/PSO change/CI99/0",
+          "genes/NTRK2/effects/primary/PSO change/CI99/1"
+        ],
+        [
+          "AD minus psoriasis",
+          "genes/NTRK2/effects/primary/AD minus PSO/estimate",
+          "genes/NTRK2/effects/primary/AD minus PSO/CI99/0",
+          "genes/NTRK2/effects/primary/AD minus PSO/CI99/1"
+        ]
+      ]
+    },
+    {
+      "tab": "Interactions",
+      "title": "Differences between diagnoses",
+      "caption": "Atopic dermatitis minus psoriasis, with 99% intervals. NTRK2 was the primary gene. The signed margins were +0.50 for NTRK2 and ANKRD33B and −0.50 for PGBD5.",
+      "axis": "log₂(CPM + 1)",
+      "digits": 3,
+      "rows": [
+        [
+          "NTRK2",
+          "genes/NTRK2/effects/primary/AD minus PSO/estimate",
+          "genes/NTRK2/effects/primary/AD minus PSO/CI99/0",
+          "genes/NTRK2/effects/primary/AD minus PSO/CI99/1"
+        ],
+        [
+          "ANKRD33B",
+          "genes/ANKRD33B/effects/primary/AD minus PSO/estimate",
+          "genes/ANKRD33B/effects/primary/AD minus PSO/CI99/0",
+          "genes/ANKRD33B/effects/primary/AD minus PSO/CI99/1"
+        ],
+        [
+          "PGBD5",
+          "genes/PGBD5/effects/primary/AD minus PSO/estimate",
+          "genes/PGBD5/effects/primary/AD minus PSO/CI99/0",
+          "genes/PGBD5/effects/primary/AD minus PSO/CI99/1"
+        ]
+      ]
+    }
+  ],
+  "absolute": 1e-10,
+  "relative": 0
+}

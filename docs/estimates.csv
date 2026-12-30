@@ -1,0 +1,182 @@
+field,type,value
+/exploratory_minimum_one_million_counts/AD/ANKRD33B,float,-0.5363751208548991
+/exploratory_minimum_one_million_counts/AD/NTRK2,float,-0.02276160776117987
+/exploratory_minimum_one_million_counts/AD/PGBD5,float,0.2920150973669478
+/exploratory_minimum_one_million_counts/AD/pairs,int,38
+/exploratory_minimum_one_million_counts/PSO/ANKRD33B,float,-2.4084214535426454
+/exploratory_minimum_one_million_counts/PSO/NTRK2,float,-0.9852281454688768
+/exploratory_minimum_one_million_counts/PSO/PGBD5,float,2.1617798636649126
+/exploratory_minimum_one_million_counts/PSO/pairs,int,74
+/exploratory_minimum_one_million_counts/interaction/ANKRD33B,float,1.8720463326877463
+/exploratory_minimum_one_million_counts/interaction/NTRK2,float,0.962466537707697
+/exploratory_minimum_one_million_counts/interaction/PGBD5,float,-1.8697647662979648
+/genes/ANKRD33B/at_least_one_CPM/AD_lesion,int,46
+/genes/ANKRD33B/at_least_one_CPM/AD_nonlesion,int,46
+/genes/ANKRD33B/at_least_one_CPM/PSO_lesion,int,88
+/genes/ANKRD33B/at_least_one_CPM/PSO_nonlesion,int,88
+/genes/ANKRD33B/decision,str,Supported
+/genes/ANKRD33B/effects/primary/AD change/AD_pairs,int,46
+/genes/ANKRD33B/effects/primary/AD change/CI95/0,float,-0.890454108055312
+/genes/ANKRD33B/effects/primary/AD change/CI95/1,float,-0.175544328500687
+/genes/ANKRD33B/effects/primary/AD change/PSO_pairs,int,0
+/genes/ANKRD33B/effects/primary/AD change/estimate,float,-0.532999218277999
+/genes/ANKRD33B/effects/primary/AD change/negative,int,30
+/genes/ANKRD33B/effects/primary/AD change/positive,int,16
+/genes/ANKRD33B/effects/primary/AD change/zero,int,0
+/genes/ANKRD33B/effects/primary/AD minus PSO/AD_pairs,int,46
+/genes/ANKRD33B/effects/primary/AD minus PSO/CI95/0,float,1.42500618490843
+/genes/ANKRD33B/effects/primary/AD minus PSO/CI95/1,float,2.23325670209924
+/genes/ANKRD33B/effects/primary/AD minus PSO/CI99/0,float,1.29283619752574
+/genes/ANKRD33B/effects/primary/AD minus PSO/CI99/1,float,2.36542668948193
+/genes/ANKRD33B/effects/primary/AD minus PSO/PSO_pairs,int,88
+/genes/ANKRD33B/effects/primary/AD minus PSO/estimate,float,1.82913144350383
+/genes/ANKRD33B/effects/primary/PSO change/AD_pairs,int,0
+/genes/ANKRD33B/effects/primary/PSO change/CI95/0,float,-2.55709963260386
+/genes/ANKRD33B/effects/primary/PSO change/CI95/1,float,-2.16716169095981
+/genes/ANKRD33B/effects/primary/PSO change/PSO_pairs,int,88
+/genes/ANKRD33B/effects/primary/PSO change/estimate,float,-2.36213066178183
+/genes/ANKRD33B/effects/primary/PSO change/negative,int,87
+/genes/ANKRD33B/effects/primary/PSO change/positive,int,1
+/genes/ANKRD33B/effects/primary/PSO change/zero,int,0
+/genes/ANKRD33B/effects/same-batch/AD change/AD_pairs,int,46
+/genes/ANKRD33B/effects/same-batch/AD change/CI95/0,float,-0.890454108055312
+/genes/ANKRD33B/effects/same-batch/AD change/CI95/1,float,-0.175544328500687
+/genes/ANKRD33B/effects/same-batch/AD change/PSO_pairs,int,0
+/genes/ANKRD33B/effects/same-batch/AD change/estimate,float,-0.532999218277999
+/genes/ANKRD33B/effects/same-batch/AD minus PSO/AD_pairs,int,46
+/genes/ANKRD33B/effects/same-batch/AD minus PSO/CI95/0,float,1.41499460135798
+/genes/ANKRD33B/effects/same-batch/AD minus PSO/CI95/1,float,2.22449394272848
+/genes/ANKRD33B/effects/same-batch/AD minus PSO/PSO_pairs,int,87
+/genes/ANKRD33B/effects/same-batch/AD minus PSO/estimate,float,1.81974427204323
+/genes/ANKRD33B/effects/same-batch/PSO change/AD_pairs,int,0
+/genes/ANKRD33B/effects/same-batch/PSO change/CI95/0,float,-2.54909354421755
+/genes/ANKRD33B/effects/same-batch/PSO change/CI95/1,float,-2.15639343642491
+/genes/ANKRD33B/effects/same-batch/PSO change/PSO_pairs,int,87
+/genes/ANKRD33B/effects/same-batch/PSO change/estimate,float,-2.35274349032123
+/genes/ANKRD33B/effects/shared-batch adjusted/AD minus PSO/AD_pairs,int,33
+/genes/ANKRD33B/effects/shared-batch adjusted/AD minus PSO/CI95/0,float,0.920994895341111
+/genes/ANKRD33B/effects/shared-batch adjusted/AD minus PSO/CI95/1,float,1.7152975482194
+/genes/ANKRD33B/effects/shared-batch adjusted/AD minus PSO/PSO_pairs,int,87
+/genes/ANKRD33B/effects/shared-batch adjusted/AD minus PSO/estimate,float,1.31814622178025
+/genes/ANKRD33B/primary_criteria_pass,bool,True
+/genes/ANKRD33B/priority,str,secondary
+/genes/ANKRD33B/sensitivity_signs_pass,bool,True
+/genes/NTRK2/at_least_one_CPM/AD_lesion,int,46
+/genes/NTRK2/at_least_one_CPM/AD_nonlesion,int,46
+/genes/NTRK2/at_least_one_CPM/PSO_lesion,int,88
+/genes/NTRK2/at_least_one_CPM/PSO_nonlesion,int,88
+/genes/NTRK2/decision,str,Inconclusive
+/genes/NTRK2/effects/primary/AD change/AD_pairs,int,46
+/genes/NTRK2/effects/primary/AD change/CI95/0,float,-0.180147260467792
+/genes/NTRK2/effects/primary/AD change/CI95/1,float,0.196781703108372
+/genes/NTRK2/effects/primary/AD change/CI99/0,float,-0.243353695723888
+/genes/NTRK2/effects/primary/AD change/CI99/1,float,0.259988138364469
+/genes/NTRK2/effects/primary/AD change/PSO_pairs,int,0
+/genes/NTRK2/effects/primary/AD change/estimate,float,0.0083172213202901
+/genes/NTRK2/effects/primary/AD change/negative,int,19
+/genes/NTRK2/effects/primary/AD change/positive,int,27
+/genes/NTRK2/effects/primary/AD change/zero,int,0
+/genes/NTRK2/effects/primary/AD minus PSO/AD_pairs,int,46
+/genes/NTRK2/effects/primary/AD minus PSO/CI95/0,float,0.738781418375696
+/genes/NTRK2/effects/primary/AD minus PSO/CI95/1,float,1.21315066037343
+/genes/NTRK2/effects/primary/AD minus PSO/CI99/0,float,0.662024701137672
+/genes/NTRK2/effects/primary/AD minus PSO/CI99/1,float,1.28990737761146
+/genes/NTRK2/effects/primary/AD minus PSO/PSO_pairs,int,88
+/genes/NTRK2/effects/primary/AD minus PSO/estimate,float,0.975966039374564
+/genes/NTRK2/effects/primary/PSO change/AD_pairs,int,0
+/genes/NTRK2/effects/primary/PSO change/CI95/0,float,-1.11551096906636
+/genes/NTRK2/effects/primary/PSO change/CI95/1,float,-0.819786667042191
+/genes/NTRK2/effects/primary/PSO change/CI99/0,float,-1.16356217002004
+/genes/NTRK2/effects/primary/PSO change/CI99/1,float,-0.77173546608851
+/genes/NTRK2/effects/primary/PSO change/PSO_pairs,int,88
+/genes/NTRK2/effects/primary/PSO change/estimate,float,-0.967648818054274
+/genes/NTRK2/effects/primary/PSO change/negative,int,80
+/genes/NTRK2/effects/primary/PSO change/positive,int,8
+/genes/NTRK2/effects/primary/PSO change/zero,int,0
+/genes/NTRK2/effects/same-batch/AD change/AD_pairs,int,46
+/genes/NTRK2/effects/same-batch/AD change/CI95/0,float,-0.180147260467792
+/genes/NTRK2/effects/same-batch/AD change/CI95/1,float,0.196781703108372
+/genes/NTRK2/effects/same-batch/AD change/PSO_pairs,int,0
+/genes/NTRK2/effects/same-batch/AD change/estimate,float,0.0083172213202901
+/genes/NTRK2/effects/same-batch/AD minus PSO/AD_pairs,int,46
+/genes/NTRK2/effects/same-batch/AD minus PSO/CI95/0,float,0.732327986953948
+/genes/NTRK2/effects/same-batch/AD minus PSO/CI95/1,float,1.20825230782487
+/genes/NTRK2/effects/same-batch/AD minus PSO/PSO_pairs,int,87
+/genes/NTRK2/effects/same-batch/AD minus PSO/estimate,float,0.97029014738941
+/genes/NTRK2/effects/same-batch/PSO change/AD_pairs,int,0
+/genes/NTRK2/effects/same-batch/PSO change/CI95/0,float,-1.11113299611498
+/genes/NTRK2/effects/same-batch/PSO change/CI95/1,float,-0.812812856023262
+/genes/NTRK2/effects/same-batch/PSO change/PSO_pairs,int,87
+/genes/NTRK2/effects/same-batch/PSO change/estimate,float,-0.961972926069119
+/genes/NTRK2/effects/shared-batch adjusted/AD minus PSO/AD_pairs,int,33
+/genes/NTRK2/effects/shared-batch adjusted/AD minus PSO/CI95/0,float,0.522638768223358
+/genes/NTRK2/effects/shared-batch adjusted/AD minus PSO/CI95/1,float,1.10099146468352
+/genes/NTRK2/effects/shared-batch adjusted/AD minus PSO/PSO_pairs,int,87
+/genes/NTRK2/effects/shared-batch adjusted/AD minus PSO/estimate,float,0.811815116453439
+/genes/NTRK2/primary_criteria_pass,bool,False
+/genes/NTRK2/priority,str,primary
+/genes/NTRK2/sensitivity_signs_pass,bool,True
+/genes/PGBD5/at_least_one_CPM/AD_lesion,int,32
+/genes/PGBD5/at_least_one_CPM/AD_nonlesion,int,26
+/genes/PGBD5/at_least_one_CPM/PSO_lesion,int,86
+/genes/PGBD5/at_least_one_CPM/PSO_nonlesion,int,37
+/genes/PGBD5/decision,str,Supported
+/genes/PGBD5/effects/primary/AD change/AD_pairs,int,46
+/genes/PGBD5/effects/primary/AD change/CI95/0,float,-0.0398712429750888
+/genes/PGBD5/effects/primary/AD change/CI95/1,float,0.637558049913244
+/genes/PGBD5/effects/primary/AD change/PSO_pairs,int,0
+/genes/PGBD5/effects/primary/AD change/estimate,float,0.298843403469077
+/genes/PGBD5/effects/primary/AD change/negative,int,14
+/genes/PGBD5/effects/primary/AD change/positive,int,32
+/genes/PGBD5/effects/primary/AD change/zero,int,0
+/genes/PGBD5/effects/primary/AD minus PSO/AD_pairs,int,46
+/genes/PGBD5/effects/primary/AD minus PSO/CI95/0,float,-2.28519655392354
+/genes/PGBD5/effects/primary/AD minus PSO/CI95/1,float,-1.48156048069952
+/genes/PGBD5/effects/primary/AD minus PSO/CI99/0,float,-2.41587137958878
+/genes/PGBD5/effects/primary/AD minus PSO/CI99/1,float,-1.35088565503428
+/genes/PGBD5/effects/primary/AD minus PSO/PSO_pairs,int,88
+/genes/PGBD5/effects/primary/AD minus PSO/estimate,float,-1.88337851731153
+/genes/PGBD5/effects/primary/PSO change/AD_pairs,int,0
+/genes/PGBD5/effects/primary/PSO change/CI95/0,float,1.95944253020878
+/genes/PGBD5/effects/primary/PSO change/CI95/1,float,2.40500131135244
+/genes/PGBD5/effects/primary/PSO change/PSO_pairs,int,88
+/genes/PGBD5/effects/primary/PSO change/estimate,float,2.18222192078061
+/genes/PGBD5/effects/primary/PSO change/negative,int,3
+/genes/PGBD5/effects/primary/PSO change/positive,int,84
+/genes/PGBD5/effects/primary/PSO change/zero,int,1
+/genes/PGBD5/effects/same-batch/AD change/AD_pairs,int,46
+/genes/PGBD5/effects/same-batch/AD change/CI95/0,float,-0.0398712429750888
+/genes/PGBD5/effects/same-batch/AD change/CI95/1,float,0.637558049913244
+/genes/PGBD5/effects/same-batch/AD change/PSO_pairs,int,0
+/genes/PGBD5/effects/same-batch/AD change/estimate,float,0.298843403469077
+/genes/PGBD5/effects/same-batch/AD minus PSO/AD_pairs,int,46
+/genes/PGBD5/effects/same-batch/AD minus PSO/CI95/0,float,-2.27235008880316
+/genes/PGBD5/effects/same-batch/AD minus PSO/CI95/1,float,-1.46767007971384
+/genes/PGBD5/effects/same-batch/AD minus PSO/PSO_pairs,int,87
+/genes/PGBD5/effects/same-batch/AD minus PSO/estimate,float,-1.8700100842585
+/genes/PGBD5/effects/same-batch/PSO change/AD_pairs,int,0
+/genes/PGBD5/effects/same-batch/PSO change/CI95/0,float,1.94507049140837
+/genes/PGBD5/effects/same-batch/PSO change/CI95/1,float,2.39263648404679
+/genes/PGBD5/effects/same-batch/PSO change/PSO_pairs,int,87
+/genes/PGBD5/effects/same-batch/PSO change/estimate,float,2.16885348772758
+/genes/PGBD5/effects/shared-batch adjusted/AD minus PSO/AD_pairs,int,33
+/genes/PGBD5/effects/shared-batch adjusted/AD minus PSO/CI95/0,float,-2.02558803253888
+/genes/PGBD5/effects/shared-batch adjusted/AD minus PSO/CI95/1,float,-1.10030192976715
+/genes/PGBD5/effects/shared-batch adjusted/AD minus PSO/PSO_pairs,int,87
+/genes/PGBD5/effects/shared-batch adjusted/AD minus PSO/estimate,float,-1.56294498115302
+/genes/PGBD5/primary_criteria_pass,bool,True
+/genes/PGBD5/priority,str,secondary
+/genes/PGBD5/sensitivity_signs_pass,bool,True
+/roster/biopsies,int,376
+/roster/disposition/Atopic eczema: eligible pair,int,46
+/roster/disposition/Atopic eczema: unpaired,int,2
+/roster/disposition/Nummular Eczema: different diagnosis,int,52
+/roster/disposition/psoriasis: eligible pair,int,88
+/roster/disposition/psoriasis: unpaired,int,2
+/roster/donors,int,190
+/roster/excluded_rows,int,27
+/roster/matrix_samples,int,564
+/roster/retained_rows,int,28488
+/roster/selected_biopsies,int,268
+/roster/unlisted_samples,int,188
+/unit,str,log2(CPM + 1)

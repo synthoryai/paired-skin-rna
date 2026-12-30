@@ -1,0 +1,12 @@
+{
+  "GSE154200_family.xml.tgz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE154nnn/GSE154200/miniml/GSE154200_family.xml.tgz",
+    "bytes": 19379,
+    "sha256": "b8b58321c157746fc177d1e01114c636c1ba1e27379a19ac951a91b69c64d97e"
+  },
+  "GSE154200_countMat.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE154nnn/GSE154200/suppl/GSE154200_countMat.txt.gz",
+    "bytes": 17078378,
+    "sha256": "265f511f19df250757de1f54af4830a0498c7954311c55b043a474a0793df0ce"
+  }
+}

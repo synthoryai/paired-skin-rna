@@ -1,0 +1,327 @@
+{
+  "exploratory_minimum_one_million_counts": {
+    "AD": {
+      "ANKRD33B": -0.5363751208548991,
+      "NTRK2": -0.02276160776117987,
+      "PGBD5": 0.2920150973669478,
+      "pairs": 38
+    },
+    "PSO": {
+      "ANKRD33B": -2.4084214535426454,
+      "NTRK2": -0.9852281454688768,
+      "PGBD5": 2.1617798636649126,
+      "pairs": 74
+    },
+    "interaction": {
+      "ANKRD33B": 1.8720463326877463,
+      "NTRK2": 0.962466537707697,
+      "PGBD5": -1.8697647662979648
+    }
+  },
+  "genes": {
+    "ANKRD33B": {
+      "at_least_one_CPM": {
+        "AD_lesion": 46,
+        "AD_nonlesion": 46,
+        "PSO_lesion": 88,
+        "PSO_nonlesion": 88
+      },
+      "decision": "Supported",
+      "effects": {
+        "primary": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.890454108055312,
+              -0.175544328500687
+            ],
+            "PSO_pairs": 0,
+            "estimate": -0.532999218277999,
+            "negative": 30,
+            "positive": 16,
+            "zero": 0
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              1.42500618490843,
+              2.23325670209924
+            ],
+            "CI99": [
+              1.29283619752574,
+              2.36542668948193
+            ],
+            "PSO_pairs": 88,
+            "estimate": 1.82913144350383
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              -2.55709963260386,
+              -2.16716169095981
+            ],
+            "PSO_pairs": 88,
+            "estimate": -2.36213066178183,
+            "negative": 87,
+            "positive": 1,
+            "zero": 0
+          }
+        },
+        "same-batch": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.890454108055312,
+              -0.175544328500687
+            ],
+            "PSO_pairs": 0,
+            "estimate": -0.532999218277999
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              1.41499460135798,
+              2.22449394272848
+            ],
+            "PSO_pairs": 87,
+            "estimate": 1.81974427204323
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              -2.54909354421755,
+              -2.15639343642491
+            ],
+            "PSO_pairs": 87,
+            "estimate": -2.35274349032123
+          }
+        },
+        "shared-batch adjusted": {
+          "AD minus PSO": {
+            "AD_pairs": 33,
+            "CI95": [
+              0.920994895341111,
+              1.7152975482194
+            ],
+            "PSO_pairs": 87,
+            "estimate": 1.31814622178025
+          }
+        }
+      },
+      "primary_criteria_pass": true,
+      "priority": "secondary",
+      "sensitivity_signs_pass": true
+    },
+    "NTRK2": {
+      "at_least_one_CPM": {
+        "AD_lesion": 46,
+        "AD_nonlesion": 46,
+        "PSO_lesion": 88,
+        "PSO_nonlesion": 88
+      },
+      "decision": "Inconclusive",
+      "effects": {
+        "primary": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.180147260467792,
+              0.196781703108372
+            ],
+            "CI99": [
+              -0.243353695723888,
+              0.259988138364469
+            ],
+            "PSO_pairs": 0,
+            "estimate": 0.0083172213202901,
+            "negative": 19,
+            "positive": 27,
+            "zero": 0
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              0.738781418375696,
+              1.21315066037343
+            ],
+            "CI99": [
+              0.662024701137672,
+              1.28990737761146
+            ],
+            "PSO_pairs": 88,
+            "estimate": 0.975966039374564
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              -1.11551096906636,
+              -0.819786667042191
+            ],
+            "CI99": [
+              -1.16356217002004,
+              -0.77173546608851
+            ],
+            "PSO_pairs": 88,
+            "estimate": -0.967648818054274,
+            "negative": 80,
+            "positive": 8,
+            "zero": 0
+          }
+        },
+        "same-batch": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.180147260467792,
+              0.196781703108372
+            ],
+            "PSO_pairs": 0,
+            "estimate": 0.0083172213202901
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              0.732327986953948,
+              1.20825230782487
+            ],
+            "PSO_pairs": 87,
+            "estimate": 0.97029014738941
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              -1.11113299611498,
+              -0.812812856023262
+            ],
+            "PSO_pairs": 87,
+            "estimate": -0.961972926069119
+          }
+        },
+        "shared-batch adjusted": {
+          "AD minus PSO": {
+            "AD_pairs": 33,
+            "CI95": [
+              0.522638768223358,
+              1.10099146468352
+            ],
+            "PSO_pairs": 87,
+            "estimate": 0.811815116453439
+          }
+        }
+      },
+      "primary_criteria_pass": false,
+      "priority": "primary",
+      "sensitivity_signs_pass": true
+    },
+    "PGBD5": {
+      "at_least_one_CPM": {
+        "AD_lesion": 32,
+        "AD_nonlesion": 26,
+        "PSO_lesion": 86,
+        "PSO_nonlesion": 37
+      },
+      "decision": "Supported",
+      "effects": {
+        "primary": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.0398712429750888,
+              0.637558049913244
+            ],
+            "PSO_pairs": 0,
+            "estimate": 0.298843403469077,
+            "negative": 14,
+            "positive": 32,
+            "zero": 0
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              -2.28519655392354,
+              -1.48156048069952
+            ],
+            "CI99": [
+              -2.41587137958878,
+              -1.35088565503428
+            ],
+            "PSO_pairs": 88,
+            "estimate": -1.88337851731153
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              1.95944253020878,
+              2.40500131135244
+            ],
+            "PSO_pairs": 88,
+            "estimate": 2.18222192078061,
+            "negative": 3,
+            "positive": 84,
+            "zero": 1
+          }
+        },
+        "same-batch": {
+          "AD change": {
+            "AD_pairs": 46,
+            "CI95": [
+              -0.0398712429750888,
+              0.637558049913244
+            ],
+            "PSO_pairs": 0,
+            "estimate": 0.298843403469077
+          },
+          "AD minus PSO": {
+            "AD_pairs": 46,
+            "CI95": [
+              -2.27235008880316,
+              -1.46767007971384
+            ],
+            "PSO_pairs": 87,
+            "estimate": -1.8700100842585
+          },
+          "PSO change": {
+            "AD_pairs": 0,
+            "CI95": [
+              1.94507049140837,
+              2.39263648404679
+            ],
+            "PSO_pairs": 87,
+            "estimate": 2.16885348772758
+          }
+        },
+        "shared-batch adjusted": {
+          "AD minus PSO": {
+            "AD_pairs": 33,
+            "CI95": [
+              -2.02558803253888,
+              -1.10030192976715
+            ],
+            "PSO_pairs": 87,
+            "estimate": -1.56294498115302
+          }
+        }
+      },
+      "primary_criteria_pass": true,
+      "priority": "secondary",
+      "sensitivity_signs_pass": true
+    }
+  },
+  "roster": {
+    "biopsies": 376,
+    "disposition": {
+      "Atopic eczema: eligible pair": 46,
+      "Atopic eczema: unpaired": 2,
+      "Nummular Eczema: different diagnosis": 52,
+      "psoriasis: eligible pair": 88,
+      "psoriasis: unpaired": 2
+    },
+    "donors": 190,
+    "excluded_rows": 27,
+    "matrix_samples": 564,
+    "retained_rows": 28488,
+    "selected_biopsies": 268,
+    "unlisted_samples": 188
+  },
+  "unit": "log2(CPM + 1)"
+}
